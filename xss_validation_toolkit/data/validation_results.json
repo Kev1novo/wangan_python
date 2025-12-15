@@ -1,0 +1,93 @@
+{
+  "overall": {
+    "accuracy": 0.09345794392523364,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.3548387096774194,
+    "fnr": 1.0
+  },
+  "grade": "D (较差)",
+  "by_category": {
+    "base64_encoding": {
+      "total": 21,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "hex_encoding": {
+      "total": 9,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "unicode_encoding": {
+      "total": 14,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "url_encoding": {
+      "total": 7,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "html_entity": {
+      "total": 7,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "octal_encoding": {
+      "total": 2,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "unusual_tags": {
+      "total": 14,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "malformed_tags": {
+      "total": 14,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "rare_events": {
+      "total": 20,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "waf_bypass": {
+      "total": 32,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "protocol_bypass": {
+      "total": 13,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "nested_encoding": {
+      "total": 5,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "dom_xss": {
+      "total": 12,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "special_chars": {
+      "total": 6,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "framework_specific": {
+      "total": 7,
+      "correct": 0,
+      "rate": 0.0
+    },
+    "benign": {
+      "total": 31,
+      "correct": 20,
+      "rate": 0.6451612903225806
+    }
+  }
+}
